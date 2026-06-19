@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="myapp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="/node_modules/angular/angular.js"></script>
+    <script src="js/app.js"></script>
+    <title>form</title>
+    <center>
+    <h1>form</h1>
+</head>
+<body ng-controller="maincontroller">
+  <form name="studentform ">
+    <label>name</label>
+    <input type="text" ng-model="student.name" placeholder="enter name" ><br><br>
+    <label>email</label>
+    <input type="email" ng-model="student.email"><br><br>
+    <label>password</label>
+    <input type="password" ng-model="student.password" ><br><br>
+    <label>address</label>
+    <input type="textarea"><br><br>
+    <label>gender</label>
+    <input type="radio" name="gender">male
+    <input type="radio" name="gender">female<br>
+    <label>stream </label><br>
+    <select ng-model="student.department">
+          <option>select </option>
+        <option>cse</option>
+          <option>ece</option>
+            <option>ce</option>
+    </select><br
+
+    </center>
+    </form>
+   
+    <p>Name:{{student.name}}</p>
+    <p>Email:{{student.email}}</p>
+    <h2>Form States</h2>
+
+<p>Form Valid: {{studentform.$valid}}</p>
+
+<p>Form Invalid: {{studentform.$invalid}}</p>
+
+<p>Name Dirty: {{studentform.name.$dirty}}</p>
+
+<p>Name Pristine: {{studentform.name.$pristine}}</p>
+
+<p>Name Touched: {{studentform.name.$touched}}</p>
+
+<p>Name Untouched: {{studentform.name.$untouched}}</p>
+</body>
+</html>    
